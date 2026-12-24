@@ -78,7 +78,7 @@ function prepare() {
 
 /* ===== الإعدادات (املأ الروابط هنا) ===== */
 const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQimuwWdRiJr45H_T5QBH_PmxAR9trMyLiNq47ROdk_BG85FoC7Xc5ffV27zkr9MiGjhDmf3hqydwPv/pub?gid=1484761532&single=true&output=csv";   // رابط Google Sheet المنشور بصيغة CSV (اتركه فارغًا لاستعمال Scripte.js)
-const TRACK_URL = "https://script.google.com/macros/s/AKfycbx1HyGIfUU9FPjN5TvlV8Os5D0APfvTZxDZrHU5ZdakdiXI6MfadzsfyOPsxTFUAMfr/exec";       // رابط Google Apps Script لتسجيل نقرات الطلب
+const TRACK_URL = "https://script.google.com/macros/s/AKfycbw7WJ6thln14GTNOMRlSetC9XnTiWZMoDIYWpAMf_jjdIyRVGYufXhTCihWi_5UkvdiVQ/exec";       // رابط Google Apps Script لتسجيل نقرات الطلب
 const SOCIAL = { instagram: "https://www.instagram.com/storedakhla0/", tiktok: "https://www.tiktok.com/@storedakhla", facebook: "https://www.facebook.com/StoreDakhla2", channel: "" };  // روابط حساباتك
 const CD_URL = "https://ysf1988.github.io/cd/";
 const CDN = {ar:"أقراص", fr:"Disques", en:"Discs"};
