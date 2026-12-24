@@ -3,8 +3,8 @@ const WA = "212777497771", PHONE = "0777497771";
 
 const T = {
  ar: {ph:"ابحث عن لعبة، كود CUSA، أو سنة...", all:"الكل", arOnly:"ألعاب بالعربية فقط", print:"🖨️ PDF",
-  tag:"كتالوج ألعاب PS4 المعدّلة", h2:"🎮 مرحباً بك في عالم ألعاب PS4!",
-  h3:"هل تمتلك جهاز PS4 معدّلاً وتبحث عن ألعاب جديدة؟ أنت في المكان المناسب!",
+  tag:"كتالوج ألعاب PS3 المعدّلة", h2:"🎮 مرحباً بك في عالم ألعاب PS3!",
+  h3:"هل تمتلك جهاز PS3 معدّلاً وتبحث عن ألعاب جديدة؟ أنت في المكان المناسب!",
   p1:"اكتشف أكثر من {n} لعبة متنوعة، واختر ألعابك المفضلة واستفد من خدمة تثبيت الألعاب بسرعة واحترافية.",
   p2:"لم تجد اللعبة التي تبحث عنها؟ راسلنا وسنعمل على توفيرها لك.",
   f:["🎮 ألعاب متنوعة","⚡ تثبيت سريع","🚚 توصيل مجاني داخل الداخلة"],
@@ -14,10 +14,10 @@ const T = {
   la:"العربية", le:"الإنجليزية", gb:"جيغا", mb:"ميغا", order:"🛒 اطلب عبر واتساب", cart:"الألعاب المحددة",
   send:"إرسال عبر واتساب 💬", clear:"إفراغ السلة", total:"المجموع", none:"لا توجد نتائج مطابقة لبحثك",
   req:"اطلب هذه اللعبة عبر واتساب", reqMsg:"سلام، أبحث عن اللعبة:", head:"أريد طلب الألعاب التالية:",
-  hello:"سلام Store Dakhla، أريد الاستفسار عن ألعاب PS4", pick:"حدد لإضافة السلة"},
+  hello:"سلام Store Dakhla، أريد الاستفسار عن ألعاب PS3", pick:"حدد لإضافة السلة"},
  fr: {ph:"Cherchez un jeu, un code CUSA, une année...", all:"Tout", arOnly:"Jeux en arabe seulement", print:"🖨️ PDF",
-  tag:"CATALOGUE DE JEUX PS4 DÉBLOQUÉE", h2:"🎮 Bienvenue dans l'univers des jeux PS4 !",
-  h3:"Vous avez une PS4 débloquée et cherchez de nouveaux jeux ? Vous êtes au bon endroit !",
+  tag:"CATALOGUE DE JEUX PS3 DÉBLOQUÉE", h2:"🎮 Bienvenue dans l'univers des jeux PS3 !",
+  h3:"Vous avez une PS3 débloquée et cherchez de nouveaux jeux ? Vous êtes au bon endroit !",
   p1:"Découvrez plus de {n} jeux variés, choisissez vos favoris et profitez d'une installation rapide et professionnelle.",
   p2:"Vous ne trouvez pas votre jeu ? Écrivez-nous, nous le trouverons pour vous.",
   f:["🎮 Jeux variés","⚡ Installation rapide","🚚 Livraison gratuite à Dakhla"],
@@ -27,10 +27,10 @@ const T = {
   la:"Arabe", le:"Anglais", gb:"Go", mb:"Mo", order:"🛒 Commander sur WhatsApp", cart:"Jeux sélectionnés",
   send:"Envoyer sur WhatsApp 💬", clear:"Vider le panier", total:"Total", none:"Aucun résultat pour votre recherche",
   req:"Demander ce jeu sur WhatsApp", reqMsg:"Bonjour, je cherche le jeu :", head:"Je souhaite commander les jeux suivants :",
-  hello:"Bonjour Store Dakhla, je voudrais des infos sur les jeux PS4", pick:"Cochez pour ajouter au panier"},
+  hello:"Bonjour Store Dakhla, je voudrais des infos sur les jeux PS3", pick:"Cochez pour ajouter au panier"},
  en: {ph:"Search a game, CUSA code, or year...", all:"All", arOnly:"Arabic-language games only", print:"🖨️ PDF",
-  tag:"MODDED PS4 GAMES CATALOGUE", h2:"🎮 Welcome to the world of PS4 games!",
-  h3:"Do you own a modded PS4 and want new games? You're in the right place!",
+  tag:"MODDED PS3 GAMES CATALOGUE", h2:"🎮 Welcome to the world of PS3 games!",
+  h3:"Do you own a modded PS3 and want new games? You're in the right place!",
   p1:"Discover {n}+ different games, pick your favourites and enjoy fast, professional installation.",
   p2:"Can't find your game? Message us and we'll get it for you.",
   f:["🎮 Wide selection","⚡ Fast installation","🚚 Free delivery in Dakhla"],
@@ -40,7 +40,7 @@ const T = {
   la:"Arabic", le:"English", gb:"GB", mb:"MB", order:"🛒 Order on WhatsApp", cart:"Selected games",
   send:"Send via WhatsApp 💬", clear:"Clear cart", total:"Total", none:"No games match your search",
   req:"Request this game on WhatsApp", reqMsg:"Hi, I'm looking for the game:", head:"I'd like to order these games:",
-  hello:"Hi Store Dakhla, I'd like info about PS4 games", pick:"Tick to add to cart"}
+  hello:"Hi Store Dakhla, I'd like info about PS3 games", pick:"Tick to add to cart"}
 };
 const HOW = {
  ar:{t:"📋 كيف تطلب؟",s:"لعبة واحدة:",s1:"اضغط زر «اطلب عبر واتساب» تحت اللعبة، فتفتح المحادثة برسالة جاهزة، ثم أرسلها.",
@@ -206,14 +206,14 @@ function sendCartToWhatsApp() {
 function coverFail(img) {
  const d = document.createElement("div");
  d.className = "cover-placeholder";
- d.innerHTML = "<strong>PS4</strong><small>STORE DAKHLA</small>";
+ d.innerHTML = "<strong>PS3</strong><small>STORE DAKHLA</small>";
  img.replaceWith(d);
 }
 function coverHTML(g) {
  const url = covers[g.cusa];
  if (url && url.startsWith("http"))
   return `<img src="${esc(url)}" alt="${esc(g.name)}" loading="lazy" decoding="async" onerror="coverFail(this)">`;
- return `<div class="cover-placeholder"><strong>PS4</strong><small>STORE DAKHLA</small></div>`;
+ return `<div class="cover-placeholder"><strong>PS3</strong><small>STORE DAKHLA</small></div>`;
 }
 function makeCard(g) {
  const msg = encodeURIComponent(`${g.name} (${g.source || "—"}) _ ${g.size}`);
